@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Production build (regenerate with `npm run build`; CI deploys this artifact)
+dist/
+
+# Local environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Caches & temp
+.cache/
+.temp/
+*.tmp
+*.temp
+
+# Test coverage
+coverage/
+
+# Optional: package manager stores (keep lockfile committed)
+# pnpm-store/

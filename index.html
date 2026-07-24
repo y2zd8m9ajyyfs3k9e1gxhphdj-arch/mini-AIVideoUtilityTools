@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Video Utility Tools — frame export</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>AI Video Utility Tools</h1>
+        <p class="tagline">
+          Upload a video, preview it in the player, then export the current, first,
+          or last frame as a PNG.
+        </p>
+      </header>
+
+      <main class="main">
+        <section class="card upload-card" aria-label="Upload">
+          <div class="upload-row">
+            <label class="file-label">
+              <input
+                id="file-input"
+                type="file"
+                accept="video/*"
+                hidden
+              />
+              <span class="btn btn-primary">Choose video</span>
+            </label>
+            <span id="file-name" class="file-name muted">No file selected</span>
+          </div>
+        </section>
+
+        <section class="card player-card" aria-label="Preview">
+          <div class="video-wrap">
+            <video
+              id="video"
+              class="video"
+              controls
+              playsinline
+              preload="metadata"
+            ></video>
+            <div id="empty-state" class="empty-state">
+              <p>Select a video file to preview it here.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="card export-card" aria-label="Export">
+          <span class="export-label muted">Save as PNG</span>
+          <div class="export-buttons">
+            <button id="save-current" type="button" class="btn btn-secondary" disabled>
+              Current frame
+            </button>
+            <button id="save-first" type="button" class="btn btn-secondary" disabled>
+              First frame
+            </button>
+            <button id="save-last" type="button" class="btn btn-secondary" disabled>
+              Last frame
+            </button>
+          </div>
+          <p id="status" class="status muted" role="status"></p>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
